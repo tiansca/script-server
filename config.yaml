@@ -1,0 +1,9 @@
+# 全局配置
+port: 8091
+
+# 多路由配置（支持多个接口，每个接口对应不同脚本）
+routes:
+  - path: "/execute-script1"       # 接口路由1
+    script_path: "D:\\tiansc\\go_workspace\\exec-script\\script\\test.cmd"  # 对应脚本1（Windows示例）
+  - path: "/execute-script2"       # 接口路由2
+    script_path: "D:\\tiansc\\go_workspace\\exec-script\\script\\test1.cmd"  # 对应脚本2（Windows示例）
